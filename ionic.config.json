@@ -1,0 +1,7 @@
+{
+  "name": "vocab-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}

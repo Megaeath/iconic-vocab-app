@@ -1,0 +1,137 @@
+.settings-content {
+  --background: var(--app-bg-gradient);
+}
+
+.cyber-settings-container {
+  padding: 24px;
+  height: 100%;
+}
+
+.settings-header {
+  text-align: center;
+  margin-bottom: 40px;
+  animation: fadeInDown 0.8s ease-out;
+}
+
+.header-icon {
+  font-size: 3rem;
+  color: var(--neon-cyan);
+  margin-bottom: 10px;
+  filter: drop-shadow(0 0 15px var(--neon-cyan));
+}
+
+.settings-header h2 {
+  font-weight: 800;
+  letter-spacing: 4px;
+  margin: 0;
+  color: #fff;
+}
+
+.settings-header p {
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.cyber-list {
+  background: transparent !important;
+  margin-bottom: 40px;
+}
+
+.list-group-label {
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: rgba(255, 255, 255, 0.3);
+  margin: 20px 0 10px 16px;
+  text-transform: uppercase;
+}
+
+.list-group-label.danger {
+  color: var(--ion-color-danger);
+}
+
+.cyber-item {
+  --background: rgba(255, 255, 255, 0.05);
+  --border-color: rgba(255, 255, 255, 0.1);
+  --color: #fff;
+  border-radius: 12px;
+  margin-bottom: 8px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.cyber-item.no-border {
+  --border-style: none;
+  margin-bottom: 0;
+}
+
+.item-icon {
+  color: var(--neon-cyan);
+  font-size: 1.4rem;
+}
+
+.cyber-item h3 {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.cyber-item p {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.8rem;
+}
+
+.range-container {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 0 16px 16px;
+  margin-top: -8px;
+  margin-bottom: 8px;
+  backdrop-filter: blur(10px);
+}
+
+.cyber-range {
+  --bar-background: rgba(255, 255, 255, 0.1);
+  --bar-background-active: var(--neon-cyan);
+  --knob-background: #fff;
+  --knob-box-shadow: 0 0 10px var(--neon-cyan);
+}
+
+.danger-button-container {
+  padding: 0 16px;
+}
+
+.cyber-danger-button {
+  --border-width: 2px;
+  --border-radius: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.version-info {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.15);
+  font-size: 0.65rem;
+  font-family: monospace;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Alert Styling */
+.cyber-alert {
+  --background: #0a0a1a;
+  --color: #fff;
+}
+
+.cyber-alert .alert-head {
+  color: var(--ion-color-danger) !important;
+}

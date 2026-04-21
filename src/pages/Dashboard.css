@@ -1,0 +1,106 @@
+.dashboard-content {
+  --background: var(--app-bg-gradient);
+}
+
+.cyber-dashboard-container {
+  padding: 20px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.rank-badge {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  padding: 30px 20px;
+  text-align: center;
+  margin-bottom: 20px;
+  backdrop-filter: blur(10px);
+}
+
+.rank-label {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.rank-value {
+  color: #fff;
+  font-size: 1.8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  text-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+}
+
+.stats-card {
+  --background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  margin: 0;
+  backdrop-filter: blur(5px);
+}
+
+.stats-card ion-card-subtitle {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.stats-card ion-card-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-top: 5px;
+}
+
+.neon-cyan { color: #00f2ff; text-shadow: 0 0 10px rgba(0, 242, 255, 0.5); }
+.neon-magenta { color: #ff00ea; text-shadow: 0 0 10px rgba(255, 0, 234, 0.5); }
+.neon-gold { color: #ffcc00; text-shadow: 0 0 10px rgba(255, 204, 0, 0.5); }
+
+.stats-card.large {
+  margin-top: 10px;
+}
+
+.stats-footer {
+  padding: 0 16px 16px;
+  color: rgba(255, 255, 255, 0.3);
+  font-size: 0.8rem;
+}
+
+.cyber-footer {
+  margin-top: auto;
+  padding: 20px 0;
+  color: rgba(255, 255, 255, 0.2);
+  font-size: 0.7rem;
+  font-family: monospace;
+  text-align: center;
+  position: relative;
+}
+
+.scanline {
+  height: 1px;
+  background: rgba(0, 242, 255, 0.1);
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* Custom Tab Bar Styling */
+.cyber-tab-bar {
+  --background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+ion-tab-button {
+  --color: rgba(255, 255, 255, 0.4);
+  --color-selected: #fff;
+}
+
+ion-tab-button.tab-selected ion-icon {
+  filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.8));
+}
